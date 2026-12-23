@@ -22,12 +22,12 @@
 
 | نسخة ماينكرافت | الملف |
 |---|---|
-| 26.4 و 26.4.1 (الأحدث) | `gemini-assistant-mc26.4.1-1.1.0.jar` |
-| 26.3 | `gemini-assistant-mc26.3-1.1.0.jar` |
-| 26.2 | `gemini-assistant-mc26.2-1.1.0.jar` |
-| 26.1 و 26.1.1 و 26.1.2 | `gemini-assistant-mc26.1.2-1.1.0.jar` |
-| 1.21.11 | `gemini-assistant-mc1.21.11-1.1.0.jar` (يحتاج Java 21، وفي هالنسخة WorldEdit يحتاج الغش شغال) |
-| 1.21.5 | `gemini-assistant-mc1.21.5-1.1.0.jar` (يحتاج Java 21، وفي هالنسخة WorldEdit يحتاج الغش شغال) |
+| 26.4 و 26.4.1 (الأحدث) | `gemini-assistant-mc26.4.1-1.1.1.jar` |
+| 26.3 | `gemini-assistant-mc26.3-1.1.1.jar` |
+| 26.2 | `gemini-assistant-mc26.2-1.1.1.jar` |
+| 26.1 و 26.1.1 و 26.1.2 | `gemini-assistant-mc26.1.2-1.1.1.jar` |
+| 1.21.11 | `gemini-assistant-mc1.21.11-1.1.1.jar` (يحتاج Java 21، وفي هالنسخة WorldEdit يحتاج الغش شغال) |
+| 1.21.5 | `gemini-assistant-mc1.21.5-1.1.1.jar` (يحتاج Java 21، وفي هالنسخة WorldEdit يحتاج الغش شغال) |
 
 1. ثبّت **Fabric Loader** لنسختك (من fabricmc.net/use/installer).
 2. حط في مجلد `.minecraft\mods` ملف المود اللي يناسب نسختك، و **Fabric API** لنفس النسخة (من Modrinth).
@@ -117,7 +117,7 @@
   "gemini_assistant": ["com.example.mymod.MyGeminiPlugin"]
 }
 ```
-2. الكلاس (حط `gemini-assistant-1.1.0.jar` كـ `compileOnly` في مشروعك):
+2. الكلاس (حط `gemini-assistant-1.1.1.jar` كـ `compileOnly` في مشروعك):
 ```java
 public class MyGeminiPlugin implements GeminiAssistantPlugin {
     @Override
