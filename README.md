@@ -22,12 +22,12 @@
 
 | نسخة ماينكرافت | الملف |
 |---|---|
-| 26.4 و 26.4.1 (الأحدث) | `gemini-assistant-mc26.4.1-1.3.0.jar` |
-| 26.3 | `gemini-assistant-mc26.3-1.3.0.jar` |
-| 26.2 | `gemini-assistant-mc26.2-1.3.0.jar` |
-| 26.1 و 26.1.1 و 26.1.2 | `gemini-assistant-mc26.1.2-1.3.0.jar` |
-| 1.21.11 | `gemini-assistant-mc1.21.11-1.3.0.jar` (يحتاج Java 21، وفي هالنسخة WorldEdit يحتاج الغش شغال) |
-| 1.21.5 | `gemini-assistant-mc1.21.5-1.3.0.jar` (يحتاج Java 21، وفي هالنسخة WorldEdit يحتاج الغش شغال) |
+| 26.4 و 26.4.1 (الأحدث) | `gemini-assistant-mc26.4.1-1.4.0.jar` |
+| 26.3 | `gemini-assistant-mc26.3-1.4.0.jar` |
+| 26.2 | `gemini-assistant-mc26.2-1.4.0.jar` |
+| 26.1 و 26.1.1 و 26.1.2 | `gemini-assistant-mc26.1.2-1.4.0.jar` |
+| 1.21.11 | `gemini-assistant-mc1.21.11-1.4.0.jar` (يحتاج Java 21، وفي هالنسخة WorldEdit يحتاج الغش شغال) |
+| 1.21.5 | `gemini-assistant-mc1.21.5-1.4.0.jar` (يحتاج Java 21، وفي هالنسخة WorldEdit يحتاج الغش شغال) |
 
 1. ثبّت **Fabric Loader** لنسختك (من fabricmc.net/use/installer).
 2. حط في مجلد `.minecraft\mods` ملف المود اللي يناسب نسختك، و **Fabric API** لنفس النسخة (من Modrinth).
@@ -95,6 +95,16 @@
 - الميوت والباند المؤقت يحتاجون بلقن في السيرفر وصلاحية لك.
 - الجدول في `config/gemini-assistant/punishments.json` وتقدر تعدله (شغّل اللعبة من جديد بعد التعديل). العدّاد في `offenses.json` والسجل في `punishment-log.json` جنبه.
 
+## صورة البلاغ من ديسكورد 🖼
+
+1. صوّر البلاغ بـ **Win+Shift+S** (أو "Copy image" في ديسكورد).
+2. ارجع للعبة واضغط **G**، وبعدها **Ctrl+V** أو زر **🖼 صورة**. أو امسك V وقل "عاقبه على هذا البلاغ".
+3. البوت يقرأ الاسم والمخالفة من الصورة، ويحسب المدة من الجدول، ويسألك (Y / N) قبل ما ينفذ.
+
+- تنفع لأي صورة ثانية: انسخها واسأله "وش مكتوب هنا؟".
+- الصورة تروح لـ Gemini بس لما تطلب منه يشوفها.
+- الحروف المتشابهة مثل l و I و 1 ممكن ينقرون غلط، فشيك على الاسم قبل ما تضغط Y.
+
 ## أوامر داخل النافذة
 | الأمر | وظيفته |
 |---|---|
@@ -151,7 +161,7 @@
   "gemini_assistant": ["com.example.mymod.MyGeminiPlugin"]
 }
 ```
-2. الكلاس (حط `gemini-assistant-1.3.0.jar` كـ `compileOnly` في مشروعك):
+2. الكلاس (حط `gemini-assistant-1.4.0.jar` كـ `compileOnly` في مشروعك):
 ```java
 public class MyGeminiPlugin implements GeminiAssistantPlugin {
     @Override
