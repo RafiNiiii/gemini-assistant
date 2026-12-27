@@ -22,12 +22,12 @@
 
 | نسخة ماينكرافت | الملف |
 |---|---|
-| 26.4 و 26.4.1 (الأحدث) | `gemini-assistant-mc26.4.1-1.6.3.jar` |
-| 26.3 | `gemini-assistant-mc26.3-1.6.3.jar` |
-| 26.2 | `gemini-assistant-mc26.2-1.6.3.jar` |
-| 26.1 و 26.1.1 و 26.1.2 | `gemini-assistant-mc26.1.2-1.6.3.jar` |
-| 1.21.11 | `gemini-assistant-mc1.21.11-1.6.3.jar` (يحتاج Java 21، وفي هالنسخة WorldEdit يحتاج الغش شغال) |
-| 1.21.5 | `gemini-assistant-mc1.21.5-1.6.3.jar` (يحتاج Java 21، وفي هالنسخة WorldEdit يحتاج الغش شغال) |
+| 26.4 و 26.4.1 (الأحدث) | `gemini-assistant-mc26.4.1-1.7.0.jar` |
+| 26.3 | `gemini-assistant-mc26.3-1.7.0.jar` |
+| 26.2 | `gemini-assistant-mc26.2-1.7.0.jar` |
+| 26.1 و 26.1.1 و 26.1.2 | `gemini-assistant-mc26.1.2-1.7.0.jar` |
+| 1.21.11 | `gemini-assistant-mc1.21.11-1.7.0.jar` (يحتاج Java 21، وفي هالنسخة WorldEdit يحتاج الغش شغال) |
+| 1.21.5 | `gemini-assistant-mc1.21.5-1.7.0.jar` (يحتاج Java 21، وفي هالنسخة WorldEdit يحتاج الغش شغال) |
 
 1. ثبّت **Fabric Loader** لنسختك (من fabricmc.net/use/installer).
 2. حط في مجلد `.minecraft\mods` ملف المود اللي يناسب نسختك، و **Fabric API** لنفس النسخة (من Modrinth).
@@ -122,6 +122,8 @@ Gemini حافظ إن "ابدأ القيم" معناها `/pof admin start`، و�
 - يتذكر اسم كل لاعب تعاقبه عن طريقه، **أياً كان السبب**، حتى لو السبب مو في الجدول. قل "مين اللي بندته أمس؟" أو "وش سوى abc قبل؟".
 - "فك الباند عن abc" يشتغل بأول حروف الاسم حتى لو اللاعب مو موجود في السيرفر.
 - إذا قلت مدة ثانية، كلامك هو اللي يمشي.
+- **من الشات بدون ما تروح له:** إذا طلع تنبيه مثل `[AC] Bob failed Auto Clicker (T) [9/38] @ffa`، قل "فيه لاعب في الشات اسمه يبدأ بـ bob، بنده 3 أيام أوتو كليكر". يلقى الاسم كامل حتى لو اللاعب في عالم ثاني (ffa أو survival أو hub)، ويكتب لك التنبيه في التأكيد، وما ينفذ إلا بعد Y. وتقدر تسأله "وش التنبيهات اللي في الشات؟".
+- الشات محفوظ في الذاكرة بس لين تطلع من السيرفر. آخر التنبيهات تنرسل لـ Gemini مع رسايلك، وباقي الشات بس لما يحتاج يقرأه.
 - الميوت والباند المؤقت يحتاجون بلقن في السيرفر وصلاحية لك.
 - الجدول في `config/gemini-assistant/punishments.json` وتقدر تعدله (شغّل اللعبة من جديد بعد التعديل). العدّاد في `offenses.json` والسجل في `punishment-log.json` جنبه.
 
@@ -192,7 +194,7 @@ Gemini حافظ إن "ابدأ القيم" معناها `/pof admin start`، و�
   "gemini_assistant": ["com.example.mymod.MyGeminiPlugin"]
 }
 ```
-2. الكلاس (حط `gemini-assistant-1.6.3.jar` كـ `compileOnly` في مشروعك):
+2. الكلاس (حط `gemini-assistant-1.7.0.jar` كـ `compileOnly` في مشروعك):
 ```java
 public class MyGeminiPlugin implements GeminiAssistantPlugin {
     @Override
