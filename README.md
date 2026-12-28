@@ -10,7 +10,7 @@
 - **مفتاح Gemini:** الصقه بـ Ctrl+V. يطلع نقاط عشان ما ينشاف، واضغط "إظهار" عشان تشوفه.
 - **الموديل:** اسم موديل Gemini.
 - **زر التكلم بالصوت** و**زر نافذة الكتابة:** اضغط على الزر وبعدين اضغط الزر اللي تبغاه من الكيبورد. Esc يرجعه للأصلي.
-- **لغة الرد:** سعودي أو English. Gemini يرد بهاللغة دايماً.
+- **لهجة الرد:** سعودي، جزائري، مصري، إماراتي، كويتي، عراقي، شامي، مغربي، عربية فصحى، أو English. غيرها من الزر، أو قل له "تكلم جزائري". تقدر تكلمه بأي لهجة، والكلام المكتوب في شاشات المود نفسه يبقى مثل ما هو.
 - **الرد بالصوت:** لو شغال، Gemini يتكلم بصوت طبيعي بدل ما يكتب في الشات. ولو تكلمت أو كتبت وهو يتكلم، يسكت ويسمعك.
 - **نوع الصوت:** اختار صوت رجل أو حرمة، واضغط **▶ جرب** تسمع عينة منه.
 - **احصل على مفتاح مجاني:** يفتح صفحة Google AI Studio.
@@ -22,12 +22,12 @@
 
 | نسخة ماينكرافت | الملف |
 |---|---|
-| 26.4 و 26.4.1 (الأحدث) | `gemini-assistant-mc26.4.1-1.8.1.jar` |
-| 26.3 | `gemini-assistant-mc26.3-1.8.1.jar` |
-| 26.2 | `gemini-assistant-mc26.2-1.8.1.jar` |
-| 26.1 و 26.1.1 و 26.1.2 | `gemini-assistant-mc26.1.2-1.8.1.jar` |
-| 1.21.11 | `gemini-assistant-mc1.21.11-1.8.1.jar` (يحتاج Java 21، وفي هالنسخة WorldEdit يحتاج الغش شغال) |
-| 1.21.5 | `gemini-assistant-mc1.21.5-1.8.1.jar` (يحتاج Java 21، وفي هالنسخة WorldEdit يحتاج الغش شغال) |
+| 26.4 و 26.4.1 (الأحدث) | `gemini-assistant-mc26.4.1-1.9.0.jar` |
+| 26.3 | `gemini-assistant-mc26.3-1.9.0.jar` |
+| 26.2 | `gemini-assistant-mc26.2-1.9.0.jar` |
+| 26.1 و 26.1.1 و 26.1.2 | `gemini-assistant-mc26.1.2-1.9.0.jar` |
+| 1.21.11 | `gemini-assistant-mc1.21.11-1.9.0.jar` (يحتاج Java 21، وفي هالنسخة WorldEdit يحتاج الغش شغال) |
+| 1.21.5 | `gemini-assistant-mc1.21.5-1.9.0.jar` (يحتاج Java 21، وفي هالنسخة WorldEdit يحتاج الغش شغال) |
 
 1. ثبّت **Fabric Loader** لنسختك (من fabricmc.net/use/installer).
 2. حط في مجلد `.minecraft\mods` ملف المود اللي يناسب نسختك، و **Fabric API** لنفس النسخة (من Modrinth).
@@ -198,7 +198,7 @@ Gemini حافظ إن "ابدأ القيم" معناها `/pof admin start`، و�
   "gemini_assistant": ["com.example.mymod.MyGeminiPlugin"]
 }
 ```
-2. الكلاس (حط `gemini-assistant-1.8.1.jar` كـ `compileOnly` في مشروعك):
+2. الكلاس (حط `gemini-assistant-1.9.0.jar` كـ `compileOnly` في مشروعك):
 ```java
 public class MyGeminiPlugin implements GeminiAssistantPlugin {
     @Override
